@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاء كرم | AI Engineer Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="circle"></div>
+        <div class="circle"></div>
+        <div class="circle"></div>
+    </div>
+
+    <nav>
+        <div class="logo" data-i18n="logo">الاء</div>
+        <ul class="nav-links">
+            <li><a href="#home" data-i18n="nav.home">الرئيسية</a></li>
+            <li><a href="#about" data-i18n="nav.about">عني</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">المهارات</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">المشاريع</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">تواصل</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="lang-toggle" type="button" onclick="toggleLang()" aria-label="Toggle language">
+                <i class="fas fa-language" aria-hidden="true"></i>
+                <span class="lang-text">EN</span>
+            </button>
+            <button class="theme-toggle" type="button" onclick="toggleTheme()">
+                <span class="toggle-icon">🌙</span>
+                <span class="toggle-text" data-i18n="theme.cute">الوضع اللطيف</span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="floating-icons">
+            <i class="fas fa-brain float-icon"></i>
+            <i class="fas fa-robot float-icon"></i>
+            <i class="fas fa-microchip float-icon"></i>
+            <i class="fas fa-network-wired float-icon"></i>
+        </div>
+        <div class="hero-content">
+            <div class="profile-section">
+                <div class="profile-image-wrapper">
+                    <div class="profile-ring-outer"></div>
+                    <div class="profile-ring-inner"></div>
+                    <!-- Cartoon Girl Avatar SVG -->
+                    <div class="cartoon-avatar" id="profileImg">
+                        <svg viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background gradient -->
+                            <defs>
+                                <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#7c3aed"/>
+                                    <stop offset="100%" stop-color="#4f46e5"/>
+                                </radialGradient>
+                                <radialGradient id="skinGrad" cx="50%" cy="30%" r="60%">
+                                    <stop offset="0%" stop-color="#fde8d8"/>
+                                    <stop offset="100%" stop-color="#f9c09a"/>
+                                </radialGradient>
+                                <radialGradient id="hairGrad" cx="50%" cy="0%" r="80%">
+                                    <stop offset="0%" stop-color="#5b21b6"/>
+                                    <stop offset="100%" stop-color="#1e1b4b"/>
+                                </radialGradient>
+                            </defs>
+                            <!-- Body / shirt -->
+                            <ellipse cx="100" cy="195" rx="55" ry="35" fill="#6366f1"/>
+                            <ellipse cx="100" cy="185" rx="42" ry="30" fill="#4f46e5"/>
+                            <!-- Collar -->
+                            <path d="M78 160 Q100 175 122 160 L118 170 Q100 185 82 170 Z" fill="#818cf8"/>
+                            <!-- Neck -->
+                            <rect x="90" y="148" width="20" height="18" rx="8" fill="#fde8d8"/>
+                            <!-- Head -->
+                            <ellipse cx="100" cy="115" rx="42" ry="45" fill="url(#skinGrad)"/>
+                            <!-- Hair back -->
+                            <ellipse cx="100" cy="95" rx="45" ry="48" fill="url(#hairGrad)"/>
+                            <!-- Bangs -->
+                            <path d="M58 100 Q65 70 100 68 Q135 70 142 100 Q130 85 118 88 Q110 78 100 78 Q90 78 82 88 Q70 85 58 100Z" fill="#2d1b69"/>
+                            <!-- Hair sides -->
+                            <path d="M58 100 Q52 125 55 148 Q62 160 70 158 Q65 145 63 128 Q60 115 65 108Z" fill="url(#hairGrad)"/>
+                            <path d="M142 100 Q148 125 145 148 Q138 160 130 158 Q135 145 137 128 Q140 115 135 108Z" fill="url(#hairGrad)"/>
+                            <!-- Hair highlights -->
+                            <path d="M75 82 Q85 75 100 73 Q92 78 82 88Z" fill="#7c3aed" opacity="0.5"/>
+                            <!-- Face -->
+                            <ellipse cx="100" cy="122" rx="34" ry="36" fill="url(#skinGrad)"/>
+                            <!-- Eyebrows -->
+                            <path d="M78 108 Q86 104 92 107" stroke="#4a1d96" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                            <path d="M108 107 Q114 104 122 108" stroke="#4a1d96" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                            <!-- Eyes whites -->
+                            <ellipse cx="85" cy="117" rx="9" ry="8" fill="white"/>
+                            <ellipse cx="115" cy="117" rx="9" ry="8" fill="white"/>
+                            <!-- Iris -->
+                            <circle cx="85" cy="118" r="5.5" fill="#6366f1"/>
+                            <circle cx="115" cy="118" r="5.5" fill="#6366f1"/>
+                            <!-- Pupils -->
+                            <circle cx="86" cy="118" r="3" fill="#1e1b4b"/>
+                            <circle cx="116" cy="118" r="3" fill="#1e1b4b"/>
+                            <!-- Eye shine -->
+                            <circle cx="88" cy="115" r="1.5" fill="white"/>
+                            <circle cx="118" cy="115" r="1.5" fill="white"/>
+                            <!-- Eyelashes -->
+                            <path d="M76 111 L74 108" stroke="#1e1b4b" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M80 109 L79 106" stroke="#1e1b4b" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M84 108 L84 105" stroke="#1e1b4b" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M124 111 L126 108" stroke="#1e1b4b" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M120 109 L121 106" stroke="#1e1b4b" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M116 108 L116 105" stroke="#1e1b4b" stroke-width="1.2" stroke-linecap="round"/>
+                            <!-- Nose -->
+                            <ellipse cx="100" cy="128" rx="4" ry="2.5" fill="#f9b090" opacity="0.6"/>
+                            <!-- Blush -->
+                            <ellipse cx="75" cy="128" rx="9" ry="5" fill="#f9a8d4" opacity="0.45"/>
+                            <ellipse cx="125" cy="128" rx="9" ry="5" fill="#f9a8d4" opacity="0.45"/>
+                            <!-- Smile -->
+                            <path d="M88 138 Q100 148 112 138" stroke="#e879a0" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                            <!-- Lips -->
+                            <path d="M92 140 Q100 145 108 140" fill="#f9a8d4"/>
+                            <!-- Headband / accessory -->
+                            <path d="M60 96 Q100 82 140 96" stroke="#a78bfa" stroke-width="5" stroke-linecap="round" fill="none"/>
+                            <!-- Star accessory -->
+                            <polygon points="100,76 103,84 112,84 105,89 108,97 100,92 92,97 95,89 88,84 97,84" fill="#fbbf24" transform="scale(0.6) translate(67,52)"/>
+                            <!-- Laptop icon on shirt -->
+                            <rect x="88" y="178" width="24" height="16" rx="2" fill="#818cf8" opacity="0.7"/>
+                            <rect x="84" y="193" width="32" height="3" rx="1.5" fill="#818cf8" opacity="0.5"/>
+                        </svg>
+                    </div>
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        <span data-i18n="status.available">متاحة للعمل</span>
+                    </div>
+                </div>
+                <h2 class="profile-name" data-i18n="name">الاء كرم</h2>
+                <p class="profile-role" data-i18n="role">AI Engineer | Machine Learning & Deep Learning</p>
+
+                <div class="tech-stack">
+                    <span class="tech-tag"><i class="fab fa-python"></i> Python</span>
+                    <span class="tech-tag"><i class="fas fa-brain"></i> TensorFlow</span>
+                    <span class="tech-tag"><i class="fas fa-fire"></i> PyTorch</span>
+                    <span class="tech-tag"><i class="fas fa-chart-bar"></i> Scikit-learn</span>
+                    <span class="tech-tag"><i class="fas fa-eye"></i> Computer Vision</span>
+                    <span class="tech-tag"><i class="fas fa-comment-dots"></i> NLP</span>
+                    <span class="tech-tag"><i class="fab fa-git-alt"></i> Git</span>
+                    <span class="tech-tag"><i class="fab fa-github"></i> GitHub</span>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="https://github.com/" target="_blank" class="action-btn btn-github">
+                        <i class="fab fa-github"></i>
+                        GitHub
+                    <!-- </a>
+                    <a href="#" target="_blank" class="action-btn btn-cv">
+                        <i class="fas fa-file-alt"></i>
+                        <span data-i18n="cta.cv">السيرة الذاتية</span>
+                    </a> -->
+                    <a href="https://wa.me/01556400264" target="_blank" class="action-btn btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span data-i18n="cta.whatsapp">واتساب</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-badge">
+                <i class="fas fa-circle"></i>
+                <span data-i18n="badge.freelance">متاحة للعمل الحر</span>
+            </div>
+            <h1 data-i18n="hero.title">
+                مهندسة <span>ذكاء اصطناعي</span><br>
+                محترفة
+            </h1>
+            <p data-i18n="hero.subtitle">
+                أبني نماذج AI وأنظمة تعلم آلي قوية باستخدام Python وTensorFlow وPyTorch.<br>
+                أحول البيانات إلى ذكاء حقيقي بكود نظيف وأداء عالي.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-eye"></i>
+                    <span data-i18n="hero.btn.projects">شاهد أعمالي</span>
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-paper-plane"></i>
+                    <span data-i18n="hero.btn.contact">تواصل معي</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-title animate-on-scroll">
+            <h2 data-i18n="about.title">من أنا؟</h2>
+            <p data-i18n="about.subtitle">مهندسة ذكاء اصطناعي شغوفة ببناء أنظمة AI المتطورة</p>
+        </div>
+        <div class="about-content-full animate-on-scroll">
+            <h3 data-i18n="about.name">الاء كرم</h3>
+            <p data-i18n="about.p1">
+                مهندسة ذكاء اصطناعي متخصصة في Machine Learning و Deep Learning، بخبرة قوية في تصميم
+                وبناء نماذج AI للتعرف على الصور، معالجة اللغات الطبيعية، وأنظمة التوصيات.
+                أركز على كتابة كود نظيف وقابل للتطوير باستخدام Python وأحدث Frameworks في مجال الـ AI.
+            </p>
+            <p data-i18n="about.p2">
+                أستمتع بتحليل البيانات وتحويلها إلى نماذج ذكية تحل مشاكل حقيقية.
+                دائماً متحمسة للتعلم ومتابعة أحدث الأبحاث في عالم الذكاء الاصطناعي.
+            </p>
+            <div class="stats">
+                <div class="stat-item">
+                    <h4>+2</h4>
+                    <span data-i18n="stats.years">سنوات خبرة</span>
+                </div>
+                <div class="stat-item">
+                    <h4>+15</h4>
+                    <span data-i18n="stats.projects">مشروع AI</span>
+                </div>
+                <div class="stat-item">
+                    <h4>+8</h4>
+                    <span data-i18n="stats.models">نموذج منشور</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= HIGHLIGHTS (light + animated) ======= -->
+    <section id="highlights">
+        <div class="section-title animate-on-scroll">
+            <h2 data-i18n="highlights.title">ماذا أقدّم؟</h2>
+            <p data-i18n="highlights.subtitle">3 نقاط مختصرة عن أسلوب عملي وخدماتي</p>
+        </div>
+        <div class="highlights-grid">
+            <div class="highlight-card animate-on-scroll">
+                <div class="highlight-icon"><i class="fas fa-bolt"></i></div>
+                <h3 data-i18n="highlights.h1">حلول سريعة وخفيفة</h3>
+                <p data-i18n="highlights.p1">أهتم بالأداء وتجربة المستخدم، وأنفّذ أفكارك بشكل أنيق بدون ثِقَل على الموقع.</p>
+            </div>
+            <div class="highlight-card animate-on-scroll">
+                <div class="highlight-icon"><i class="fas fa-chart-line"></i></div>
+                <h3 data-i18n="highlights.h2">نماذج دقيقة وقابلة للتطوير</h3>
+                <p data-i18n="highlights.p2">من التدريب إلى النشر: كود منظّم، نتائج قابلة للقياس، وتجارب واضحة للـML.</p>
+            </div>
+            <div class="highlight-card animate-on-scroll">
+                <div class="highlight-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3 data-i18n="highlights.h3">جودة واعتمادية</h3>
+                <p data-i18n="highlights.p3">أركز على الاستقرار، التوثيق، ونسخ الإصدارات علشان المشروع يفضل شغال بثقة.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="section-title animate-on-scroll">
+            <h2 data-i18n="skills.title">المهارات التقنية</h2>
+            <p data-i18n="skills.subtitle">أدواتي المفضلة لبناء نماذج AI رائعة</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h3>Python</h3>
+                <p>تطوير نماذج AI وتحليل البيانات باستخدام Python مع أفضل الممارسات والأنماط</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="92%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>TensorFlow & Keras</h3>
+                <p>بناء وتدريب شبكات عصبية عميقة وتطبيقات Deep Learning</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="88%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h3>PyTorch</h3>
+                <p>تطوير نماذج متقدمة وأبحاث AI باستخدام PyTorch الديناميكي</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="83%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3>Computer Vision</h3>
+                <p>معالجة الصور والفيديو، تحديد الأجسام، والتعرف على الوجوه باستخدام OpenCV و YOLO</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="85%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fas fa-comment-dots"></i>
+                </div>
+                <h3>NLP & LLMs</h3>
+                <p>معالجة اللغات الطبيعية وبناء تطبيقات Chatbot وتحليل المشاعر</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="80%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fas fa-chart-bar"></i>
+                </div>
+                <h3>Machine Learning</h3>
+                <p>تطبيق خوارزميات ML بـ Scikit-learn وتحليل البيانات بـ Pandas و NumPy</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="90%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>Data Science</h3>
+                <p>تحليل وتصور البيانات بـ Matplotlib و Seaborn واستخراج رؤى قيّمة</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="87%"></div>
+                </div>
+            </div>
+
+            <div class="skill-card animate-on-scroll">
+                <div class="skill-icon">
+                    <i class="fab fa-git-alt"></i>
+                </div>
+                <h3>Git & GitHub</h3>
+                <p>إدارة الإصدارات والتعاون في مشاريع AI مع الفريق باستخدام Git</p>
+                <div class="skill-level">
+                    <div class="skill-level-fill" data-width="80%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="section-title animate-on-scroll">
+            <h2 data-i18n="projects.title">المشاريع</h2>
+            <p data-i18n="projects.subtitle">بعض من أعمالي الأخيرة في مجال الذكاء الاصطناعي</p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card animate-on-scroll">
+                <div class="project-image">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="project-tag">PyTorch</span>
+                        <span class="project-tag">CNN</span>
+                        <span class="project-tag">OpenCV</span>
+                    </div>
+                    <h3>نظام تحديد الأجسام</h3>
+                    <p>نموذج Computer Vision لتحديد الأجسام في الوقت الفعلي باستخدام YOLO و PyTorch</p>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-image">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="project-tag">Transformers</span>
+                        <span class="project-tag">NLP</span>
+                        <span class="project-tag">Python</span>
+                    </div>
+                    <h3>Chatbot ذكي بالعربية</h3>
+                    <p>مساعد ذكاء اصطناعي يدعم العربية والإنجليزية مبني على Transformers ونماذج LLM</p>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-image">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="project-tag">TensorFlow</span>
+                        <span class="project-tag">Keras</span>
+                        <span class="project-tag">CNN</span>
+                    </div>
+                    <h3>تشخيص الأمراض بالأشعة</h3>
+                    <p>نموذج Deep Learning لتشخيص الأمراض من صور الأشعة السينية بدقة عالية جداً</p>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-image">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="project-tag">Scikit-learn</span>
+                        <span class="project-tag">Pandas</span>
+                        <span class="project-tag">LSTM</span>
+                    </div>
+                    <h3>توقع أسعار الأسهم</h3>
+                    <p>نموذج تنبؤي يستخدم LSTM وبيانات السوق التاريخية للتنبؤ باتجاهات الأسعار</p>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card animate-on-scroll">
+                <div class="project-image">
+                    <i class="fas fa-star"></i>
+                </div>
+                <div class="project-content">
+                    <div class="project-tags">
+                        <span class="project-tag">Collaborative Filtering</span>
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">API</span>
+                    </div>
+                    <h3>نظام توصيات ذكي</h3>
+                    <p>محرك توصيات مبني على Collaborative Filtering لتوصية المنتجات والمحتوى للمستخدمين</p>
+                    <div class="project-links">
+                        <a href="#"><i class="fas fa-external-link-alt"></i> معاينة</a>
+                        <a href="#"><i class="fab fa-github"></i> الكود</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title animate-on-scroll">
+            <h2 data-i18n="contact.title">تواصلي معي</h2>
+            <p data-i18n="contact.subtitle">لدي فكرة مشروع AI؟ دعينا نتحدث عنها!</p>
+        </div>
+        <div class="contact-container animate-on-scroll">
+            <div class="contact-info">
+                <h3 data-i18n="contact.h3">مستعدة للعمل معك!</h3>
+                <p data-i18n="contact.p1">
+                    سواء كان لديك مشروع AI جديد أو تحتاج إلى تطوير نموذج موجود،
+                    أنا هنا لمساعدتك في تحويل أفكارك إلى ذكاء اصطناعي حقيقي.
+                </p>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>alaa.karam@email.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+20 1XX XXX XXXX</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span data-i18n="contact.location">مصر (جاهزة للانتقال)</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert(window.__i18nLang === 'en' ? 'Message sent! (demo only)' : 'تم إرسال الرسالة! (هذا مجرد عرض)');">
+                <div class="form-group">
+                    <input type="text" data-i18n-placeholder="form.name" placeholder="الاسم" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" data-i18n-placeholder="form.email" placeholder="البريد الإلكتروني" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" data-i18n-placeholder="form.subject" placeholder="الموضوع">
+                </div>
+                <div class="form-group">
+                    <textarea data-i18n-placeholder="form.message" placeholder="الرسالة..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    <i class="fas fa-paper-plane"></i>
+                    <span data-i18n="form.submit">إرسال الرسالة</span>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            <span data-i18n="footer.love">صُنع بـ كل حب</span> <i class="fas fa-heart"></i>
+        </p>
+        <p style="margin-top: 0.5rem; font-size: 0.9rem;">
+            <span data-i18n="footer.rights">جميع الحقوق محفوظة © 2026 | الاء كرم</span>
+        </p>
+    </footer>
+
+    <button class="to-top" type="button" id="toTopBtn" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>
